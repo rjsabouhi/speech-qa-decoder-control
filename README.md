@@ -2,6 +2,8 @@
 
 **RJ Sabouhi · Independent audio engineering study · January 2027**
 
+**[Read the one-page study (PDF)](RJ_Sabouhi_Audio_QA.pdf)**
+
 Before asking someone to repeat a take, I want to know why it entered the review queue. I replayed identical audio through Vosk with two vocabulary settings. In a simulated hall, **547 of 1,555 eligible clips (35.2%)** changed review status.
 
 A flag here means the recognizer missed the target digit under a specific scoring rule. No listener judged these clips for audible defects. This is an exploratory test of a proposed screening rule.
