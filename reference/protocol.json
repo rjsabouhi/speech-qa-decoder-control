@@ -1,0 +1,57 @@
+{
+  "architecture": "x86_64",
+  "assets": {
+    "air.zip": [
+      "https://www.iks.rwth-aachen.de/fileadmin/user_upload/downloads/forschung/tools-downloads/air_database_release_1_4.zip",
+      "d2fd52767505c402e8aed9299dcd046493c8254cfab2f769fcf480dc7c616a5f"
+    ],
+    "audio2.zip": [
+      "https://zenodo.org/api/records/3736465/files/lombardgrid_audio.zip/content",
+      "fa0cfc739705323b53ba50e148b3a144"
+    ],
+    "json2.zip": [
+      "https://zenodo.org/api/records/3736465/files/lombardgrid_json.zip/content",
+      "070bf2b1570d9381215e7e57d8f58a21"
+    ],
+    "model.zip": [
+      "https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip",
+      "30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498"
+    ],
+    "zipformer.tar.bz2": [
+      "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-zipformer-small-en-2023-06-26.tar.bz2",
+      "c8bff1091c26c49731cddbcd60ef18061142ea11523df1b73bf1b14451b9c15e"
+    ]
+  },
+  "batch": 16,
+  "bootstrap_draws": 50000,
+  "jobs": 2,
+  "mode": "FULL",
+  "packages": [
+    "certifi==2026.11.20",
+    "cffi==2.1.1",
+    "charset-normalizer==3.5.3",
+    "idna==3.22",
+    "numpy==2.3.5",
+    "pycparser==3.12",
+    "requests==2.34.2",
+    "scipy==1.17.0",
+    "sherpa-onnx-core==2.0.4",
+    "sherpa_onnx==2.0.4",
+    "soundfile==0.14.0",
+    "srt==3.5.3",
+    "tqdm==4.70.2",
+    "typing_extensions==4.16.0",
+    "urllib3==2.8.1",
+    "vosk==0.3.45",
+    "websockets==17.4"
+  ],
+  "python": "3.13.18",
+  "random_seed": 12345,
+  "replicate": "rep01",
+  "source_sha256": {
+    "runstudy.py": "0ecbecaa899249d9dbd2f5a3d1cd3648e83cfb49cd2e681463fba7d39ff13467",
+    "scoring.py": "7aa93523d0eee90f06ac35123da85016ae207b0f059f8e3512b0334df388dc04",
+    "stimuli.py": "91839bbce73cd0e17b3f08f175aea335c1407bf610f6a334bf653f0ccfb88f0e"
+  },
+  "version": "1.0"
+}
