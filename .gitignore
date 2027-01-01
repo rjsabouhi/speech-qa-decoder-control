@@ -1,0 +1,13 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env*
+*.wav
+*.flac
+*.zip
+*.tar.bz2
+*.onnx
+*.mat
+Runs/
+batches/
+config.json
